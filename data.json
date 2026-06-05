@@ -1,156 +1,326 @@
 {
-  "quiz_title": "General Knowledge Quiz",
+  "quiz_title": "Advanced Level – General Knowledge Quiz",
   "total_questions": 30,
+  "total_hint": 5,
   "questions": [
     {
-      "question": "What is the capital of Canada?",
-      "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
-      "answer": "Ottawa"
+      "question": "Which is the smallest prime number greater than 100?",
+      "options": [
+        "101",
+        "103",
+        "107",
+        "109"
+      ],
+      "answer": "101",
+      "hint": "It is the first three-digit prime number."
     },
     {
-      "question": "Who invented the telephone?",
-      "options": ["Thomas Edison", "Alexander Graham Bell", "Nikola Tesla", "Albert Einstein"],
-      "answer": "Alexander Graham Bell"
+      "question": "Who developed the theory of relativity?",
+      "options": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Niels Bohr"
+      ],
+      "answer": "Albert Einstein",
+      "hint": "This scientist is famous for the equation E=mc²."
     },
     {
-      "question": "What is the largest ocean on Earth?",
-      "options": ["Atlantic", "Indian", "Pacific", "Arctic"],
-      "answer": "Pacific"
+      "question": "Which is the longest bone in the human body?",
+      "options": [
+        "Tibia",
+        "Femur",
+        "Humerus",
+        "Fibula"
+      ],
+      "answer": "Femur",
+      "hint": "It is located in the thigh."
     },
     {
-      "question": "Which country gifted the Statue of Liberty to the USA?",
-      "options": ["Germany", "Canada", "France", "Italy"],
-      "answer": "France"
+      "question": "What is the capital of Kazakhstan?",
+      "options": [
+        "Astana (Nur-Sultan)",
+        "Almaty",
+        "Bishkek",
+        "Tashkent"
+      ],
+      "answer": "Astana (Nur-Sultan)",
+      "hint": "It was formerly called Astana and later renamed."
     },
     {
-      "question": "What is H2O commonly known as?",
-      "options": ["Hydrogen", "Water", "Oxygen", "Salt"],
-      "answer": "Water"
+      "question": "Which country was formerly known as Persia?",
+      "options": [
+        "Iran",
+        "Iraq",
+        "Turkey",
+        "Afghanistan"
+      ],
+      "answer": "Iran",
+      "hint": "It changed its name officially in 1935."
     },
     {
-      "question": "Who is the current Secretary-General of the UN (as of 2025)?",
-      "options": ["António Guterres", "Ban Ki-moon", "Kofi Annan", "Ursula von der Leyen"],
-      "answer": "António Guterres"
+      "question": "What is the SI unit of electrical resistance?",
+      "options": [
+        "Ohm",
+        "Watt",
+        "Volt",
+        "Ampere"
+      ],
+      "answer": "Ohm",
+      "hint": "Its symbol is the Greek letter Ω."
     },
     {
-      "question": "What planet is known as the Red Planet?",
-      "options": ["Venus", "Earth", "Mars", "Jupiter"],
-      "answer": "Mars"
+      "question": "Which planet has the Great Red Spot?",
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Mars",
+        "Neptune"
+      ],
+      "answer": "Jupiter",
+      "hint": "It is a giant storm larger than Earth."
     },
     {
-      "question": "Which organ purifies blood in the human body?",
-      "options": ["Heart", "Liver", "Kidney", "Lungs"],
-      "answer": "Kidney"
+      "question": "In which year did the French Revolution begin?",
+      "options": [
+        "1776",
+        "1789",
+        "1804",
+        "1812"
+      ],
+      "answer": "1789",
+      "hint": "It started with the storming of the Bastille."
     },
     {
-      "question": "Who wrote 'Romeo and Juliet'?",
-      "options": ["Charles Dickens", "Mark Twain", "William Shakespeare", "Leo Tolstoy"],
-      "answer": "William Shakespeare"
+      "question": "Who is the author of 'War and Peace'?",
+      "options": [
+        "Leo Tolstoy",
+        "Fyodor Dostoevsky",
+        "Anton Chekhov",
+        "Maxim Gorky"
+      ],
+      "answer": "Leo Tolstoy",
+      "hint": "He was a Russian writer and philosopher."
     },
     {
-      "question": "What is the currency of Japan?",
-      "options": ["Yen", "Dollar", "Won", "Yuan"],
-      "answer": "Yen"
+      "question": "Which chemical element has the symbol 'Pb'?",
+      "options": [
+        "Platinum",
+        "Lead",
+        "Palladium",
+        "Phosphorus"
+      ],
+      "answer": "Lead",
+      "hint": "Its symbol comes from the Latin word 'Plumbum'."
     },
     {
-      "question": "How many continents are there?",
-      "options": ["5", "6", "7", "8"],
-      "answer": "7"
+      "question": "What is the speed of light in vacuum?",
+      "options": [
+        "3×10^6 m/s",
+        "3×10^8 m/s",
+        "3×10^10 m/s",
+        "3×10^12 m/s"
+      ],
+      "answer": "3×10^8 m/s",
+      "hint": "It is approximately 300,000 kilometers per second."
     },
     {
-      "question": "Which gas do plants absorb from the air?",
-      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
-      "answer": "Carbon Dioxide"
+      "question": "Who proposed the heliocentric theory?",
+      "options": [
+        "Galileo",
+        "Kepler",
+        "Copernicus",
+        "Newton"
+      ],
+      "answer": "Copernicus",
+      "hint": "He suggested that the Sun is at the center of the solar system."
     },
     {
-      "question": "Who painted the Mona Lisa?",
-      "options": ["Picasso", "Van Gogh", "Da Vinci", "Michelangelo"],
-      "answer": "Da Vinci"
+      "question": "Which desert is the largest in the world?",
+      "options": [
+        "Gobi",
+        "Sahara",
+        "Antarctic Desert",
+        "Kalahari"
+      ],
+      "answer": "Antarctic Desert",
+      "hint": "Though icy, it is still classified as a desert."
     },
     {
-      "question": "What is the boiling point of water in Celsius?",
-      "options": ["50°C", "75°C", "100°C", "212°C"],
-      "answer": "100°C"
+      "question": "Which is the rarest naturally occurring element on Earth?",
+      "options": [
+        "Astatine",
+        "Francium",
+        "Rhenium",
+        "Protactinium"
+      ],
+      "answer": "Astatine",
+      "hint": "Less than a gram of it exists naturally at any time."
     },
     {
-      "question": "Which is the longest river in the world?",
-      "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
-      "answer": "Nile"
+      "question": "Which language has the oldest written texts?",
+      "options": [
+        "Latin",
+        "Sumerian",
+        "Greek",
+        "Sanskrit"
+      ],
+      "answer": "Sumerian",
+      "hint": "It was written in cuneiform script."
     },
     {
-      "question": "What is the smallest prime number?",
-      "options": ["0", "1", "2", "3"],
-      "answer": "2"
+      "question": "Who painted the ceiling of the Sistine Chapel?",
+      "options": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Raphael",
+        "Donatello"
+      ],
+      "answer": "Michelangelo",
+      "hint": "He was also a sculptor of 'David' and 'Pietà'."
     },
     {
-      "question": "Who discovered gravity?",
-      "options": ["Newton", "Einstein", "Galileo", "Faraday"],
-      "answer": "Newton"
+      "question": "Which is the heaviest naturally occurring element?",
+      "options": [
+        "Uranium",
+        "Plutonium",
+        "Thorium",
+        "Radium"
+      ],
+      "answer": "Uranium",
+      "hint": "Its most common isotope is U-238."
     },
     {
-      "question": "Which country has the most population (as of 2025)?",
-      "options": ["USA", "India", "China", "Indonesia"],
-      "answer": "India"
+      "question": "Which organelle is known as the 'powerhouse of the cell'?",
+      "options": [
+        "Nucleus",
+        "Mitochondria",
+        "Chloroplast",
+        "Ribosome"
+      ],
+      "answer": "Mitochondria",
+      "hint": "It generates ATP for energy."
     },
     {
-      "question": "How many bones are in the adult human body?",
-      "options": ["206", "201", "208", "198"],
-      "answer": "206"
+      "question": "What is the capital city of Mongolia?",
+      "options": [
+        "Astana",
+        "Ulaanbaatar",
+        "Tashkent",
+        "Bishkek"
+      ],
+      "answer": "Ulaanbaatar",
+      "hint": "It is the coldest capital city in the world."
     },
     {
-      "question": "What is the hardest natural substance?",
-      "options": ["Iron", "Diamond", "Gold", "Platinum"],
-      "answer": "Diamond"
+      "question": "Which element is liquid at room temperature?",
+      "options": [
+        "Mercury",
+        "Gallium",
+        "Bromine",
+        "Both Mercury and Bromine"
+      ],
+      "answer": "Both Mercury and Bromine",
+      "hint": "There are exactly two elements like this."
     },
     {
-      "question": "What is the chemical symbol for gold?",
-      "options": ["Au", "Ag", "Go", "Gd"],
-      "answer": "Au"
+      "question": "Which Indian mathematician invented zero?",
+      "options": [
+        "Aryabhata",
+        "Brahmagupta",
+        "Ramanujan",
+        "Bhaskara"
+      ],
+      "answer": "Brahmagupta",
+      "hint": "He lived in the 7th century CE."
     },
     {
-      "question": "In which year did World War II end?",
-      "options": ["1942", "1943", "1945", "1946"],
-      "answer": "1945"
+      "question": "Who discovered penicillin?",
+      "options": [
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Robert Koch",
+        "Edward Jenner"
+      ],
+      "answer": "Alexander Fleming",
+      "hint": "He discovered it accidentally in 1928."
     },
     {
-      "question": "Which is the smallest continent?",
-      "options": ["Europe", "Australia", "Antarctica", "South America"],
-      "answer": "Australia"
+      "question": "Which particle has a negative charge?",
+      "options": [
+        "Proton",
+        "Electron",
+        "Neutron",
+        "Photon"
+      ],
+      "answer": "Electron",
+      "hint": "It orbits the nucleus of an atom."
     },
     {
-      "question": "Which planet has the most moons?",
-      "options": ["Earth", "Mars", "Saturn", "Jupiter"],
-      "answer": "Jupiter"
+      "question": "Which country has the most time zones?",
+      "options": [
+        "Russia",
+        "USA",
+        "France",
+        "China"
+      ],
+      "answer": "France",
+      "hint": "Due to its overseas territories, it has 12 time zones."
     },
     {
-      "question": "Who was the first person to walk on the moon?",
-      "options": ["Neil Armstrong", "Buzz Aldrin", "Yuri Gagarin", "Alan Shepard"],
-      "answer": "Neil Armstrong"
+      "question": "Which is the densest planet in the Solar System?",
+      "options": [
+        "Earth",
+        "Saturn",
+        "Jupiter",
+        "Neptune"
+      ],
+      "answer": "Earth",
+      "hint": "Though not the largest, it has the highest density."
     },
     {
-      "question": "What does DNA stand for?",
-      "options": ["Deoxynucleic Acid", "Deoxyribonucleic Acid", "Dioxynucleic Acid", "Dinucleic Acid"],
-      "answer": "Deoxyribonucleic Acid"
+      "question": "Who is the Greek god of the sea?",
+      "options": [
+        "Zeus",
+        "Poseidon",
+        "Hades",
+        "Apollo"
+      ],
+      "answer": "Poseidon",
+      "hint": "He carries a trident."
     },
     {
-      "question": "What is the square root of 144?",
-      "options": ["10", "11", "12", "13"],
-      "answer": "12"
+      "question": "Which blood type is known as the universal donor?",
+      "options": [
+        "A+",
+        "O-",
+        "AB+",
+        "B-"
+      ],
+      "answer": "O-",
+      "hint": "This blood type can be given to any patient."
     },
     {
-      "question": "Who is known as the 'Father of Computers'?",
-      "options": ["Alan Turing", "Charles Babbage", "Steve Jobs", "Bill Gates"],
-      "answer": "Charles Babbage"
+      "question": "What is the most abundant gas in Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Carbon Dioxide",
+        "Nitrogen",
+        "Argon"
+      ],
+      "answer": "Nitrogen",
+      "hint": "It makes up about 78% of the atmosphere."
     },
     {
-      "question": "What is the largest mammal?",
-      "options": ["Elephant", "Blue Whale", "Giraffe", "Rhinoceros"],
-      "answer": "Blue Whale"
-    },
-    {
-      "question": "What language has the most native speakers in the world (2025)?",
-      "options": ["Hindi", "English", "Mandarin Chinese", "Spanish"],
-      "answer": "Mandarin Chinese"
+      "question": "Which scientist proposed the three laws of motion?",
+      "options": [
+        "Einstein",
+        "Newton",
+        "Galileo",
+        "Kepler"
+      ],
+      "answer": "Newton",
+      "hint": "He also discovered universal gravitation."
     }
   ]
 }

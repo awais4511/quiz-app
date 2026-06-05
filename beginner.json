@@ -1,0 +1,337 @@
+{
+  "quiz_title": "Beginner Level – General Knowledge Quiz",
+  "total_questions": 30,
+  "total_hint": 5,
+  "questions": [
+    {
+      "question": "What is the capital of India?",
+      "options": [
+        "Mumbai",
+        "New Delhi",
+        "Kolkata",
+        "Chennai"
+      ],
+      "answer": "New Delhi",
+      "hint": "It is the political capital of India, not the financial hub."
+    },
+    {
+      "question": "How many days are there in a week?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": "7",
+      "hint": "It's the standard number of days we use worldwide."
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": [
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Venus"
+      ],
+      "answer": "Mars",
+      "hint": "It looks red because of iron oxide on its surface."
+    },
+    {
+      "question": "How many letters are there in the English alphabet?",
+      "options": [
+        "24",
+        "25",
+        "26",
+        "27"
+      ],
+      "answer": "26",
+      "hint": "It starts with A and ends with Z."
+    },
+    {
+      "question": "Which animal is called the 'King of the Jungle'?",
+      "options": [
+        "Tiger",
+        "Lion",
+        "Elephant",
+        "Leopard"
+      ],
+      "answer": "Lion",
+      "hint": "This animal is often called the king for its majestic roar."
+    },
+    {
+      "question": "Which is the largest continent in the world?",
+      "options": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Australia"
+      ],
+      "answer": "Asia",
+      "hint": "It includes India and China."
+    },
+    {
+      "question": "How many colors are there in a rainbow?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": "7",
+      "hint": "Think of VIBGYOR."
+    },
+    {
+      "question": "Who invented the light bulb?",
+      "options": [
+        "Alexander Graham Bell",
+        "Thomas Edison",
+        "Albert Einstein",
+        "Isaac Newton"
+      ],
+      "answer": "Thomas Edison",
+      "hint": "He is known as the 'Wizard of Menlo Park'."
+    },
+    {
+      "question": "Which gas do humans need to breathe in?",
+      "options": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "answer": "Oxygen",
+      "hint": "We cannot live without this gas."
+    },
+    {
+      "question": "Which bird is known as the 'National Bird of India'?",
+      "options": [
+        "Crow",
+        "Parrot",
+        "Peacock",
+        "Eagle"
+      ],
+      "answer": "Peacock",
+      "hint": "This bird has beautiful colorful feathers."
+    },
+    {
+      "question": "How many players are there in a cricket team?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": "11",
+      "hint": "It is the same as a football team."
+    },
+    {
+      "question": "Which ocean is the largest?",
+      "options": [
+        "Atlantic",
+        "Indian",
+        "Arctic",
+        "Pacific"
+      ],
+      "answer": "Pacific",
+      "hint": "It lies between Asia and the Americas."
+    },
+    {
+      "question": "What is the freezing point of water?",
+      "options": [
+        "0°C",
+        "10°C",
+        "50°C",
+        "100°C"
+      ],
+      "answer": "0°C",
+      "hint": "It is the temperature at which ice forms."
+    },
+    {
+      "question": "Which festival is known as the 'Festival of Lights'?",
+      "options": [
+        "Holi",
+        "Diwali",
+        "Eid",
+        "Christmas"
+      ],
+      "answer": "Diwali",
+      "hint": "This Hindu festival is celebrated with lamps and fireworks."
+    },
+    {
+      "question": "Who is known as the 'Father of the Nation' in India?",
+      "options": [
+        "Subhas Chandra Bose",
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Bhagat Singh"
+      ],
+      "answer": "Mahatma Gandhi",
+      "hint": "He led India’s independence movement with non-violence."
+    },
+    {
+      "question": "What is the smallest planet in the Solar System?",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Venus",
+        "Pluto"
+      ],
+      "answer": "Mercury",
+      "hint": "It is also the closest planet to the Sun."
+    },
+    {
+      "question": "How many sides does a square have?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "4",
+      "hint": "All its sides are equal."
+    },
+    {
+      "question": "Which animal gives us wool?",
+      "options": [
+        "Goat",
+        "Sheep",
+        "Cow",
+        "Dog"
+      ],
+      "answer": "Sheep",
+      "hint": "Sweaters are made from its wool."
+    },
+    {
+      "question": "Which is the fastest land animal?",
+      "options": [
+        "Tiger",
+        "Cheetah",
+        "Horse",
+        "Leopard"
+      ],
+      "answer": "Cheetah",
+      "hint": "It can run faster than a car in short bursts."
+    },
+    {
+      "question": "Which fruit is known as the 'King of Fruits'?",
+      "options": [
+        "Apple",
+        "Mango",
+        "Banana",
+        "Orange"
+      ],
+      "answer": "Mango",
+      "hint": "It is a very popular fruit in summer in India."
+    },
+    {
+      "question": "Which country is called the 'Land of the Rising Sun'?",
+      "options": [
+        "India",
+        "Japan",
+        "China",
+        "Korea"
+      ],
+      "answer": "Japan",
+      "hint": "This Asian country has Tokyo as its capital."
+    },
+    {
+      "question": "How many hours are there in a day?",
+      "options": [
+        "10",
+        "12",
+        "24",
+        "30"
+      ],
+      "answer": "24",
+      "hint": "It is the time the Earth takes to rotate once."
+    },
+    {
+      "question": "What is H2O commonly known as?",
+      "options": [
+        "Salt",
+        "Water",
+        "Oxygen",
+        "Sugar"
+      ],
+      "answer": "Water",
+      "hint": "We drink it every day."
+    },
+    {
+      "question": "What is the national currency of the USA?",
+      "options": [
+        "Pound",
+        "Dollar",
+        "Euro",
+        "Yen"
+      ],
+      "answer": "Dollar",
+      "hint": "It uses the $ symbol."
+    },
+    {
+      "question": "Who wrote the 'Ramayana'?",
+      "options": [
+        "Valmiki",
+        "Tulsidas",
+        "Vyasa",
+        "Kalidasa"
+      ],
+      "answer": "Valmiki",
+      "hint": "This sage is credited with writing the original Sanskrit version."
+    },
+    {
+      "question": "Which planet is closest to the Sun?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Earth",
+        "Mars"
+      ],
+      "answer": "Mercury",
+      "hint": "It has the shortest orbit around the Sun."
+    },
+    {
+      "question": "How many bones are there in the adult human body?",
+      "options": [
+        "200",
+        "206",
+        "210",
+        "212"
+      ],
+      "answer": "206",
+      "hint": "Babies have more, but they fuse as they grow."
+    },
+    {
+      "question": "Who was the first man to step on the Moon?",
+      "options": [
+        "Neil Armstrong",
+        "Yuri Gagarin",
+        "Rakesh Sharma",
+        "Buzz Aldrin"
+      ],
+      "answer": "Neil Armstrong",
+      "hint": "He said the famous words 'One small step for man...'"
+    },
+    {
+      "question": "Which organ pumps blood in the human body?",
+      "options": [
+        "Brain",
+        "Liver",
+        "Heart",
+        "Kidney"
+      ],
+      "answer": "Heart",
+      "hint": "It beats continuously throughout life."
+    },
+    {
+      "question": "Which festival is known as the 'Festival of Colors'?",
+      "options": [
+        "Eid",
+        "Diwali",
+        "Holi",
+        "Christmas"
+      ],
+      "answer": "Holi",
+      "hint": "It is celebrated with colors and water."
+    }
+  ]
+}

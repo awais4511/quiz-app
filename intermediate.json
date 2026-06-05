@@ -1,0 +1,337 @@
+{
+  "quiz_title": "Intermediate Level \u2013 General Knowledge Quiz",
+  "total_questions": 30,
+  "total_hint": 5,
+  "questions": [
+    {
+      "question": "Which is the smallest country in the world by area?",
+      "options": [
+        "Monaco",
+        "Vatican City",
+        "Malta",
+        "Liechtenstein"
+      ],
+      "answer": "Vatican City",
+      "hint": "It is also the headquarters of the Roman Catholic Church."
+    },
+    {
+      "question": "What is the currency of the United Kingdom?",
+      "options": [
+        "Dollar",
+        "Pound Sterling",
+        "Euro",
+        "Franc"
+      ],
+      "answer": "Pound Sterling",
+      "hint": "Its symbol is \u00a3."
+    },
+    {
+      "question": "Which is the longest river in India?",
+      "options": [
+        "Ganga",
+        "Yamuna",
+        "Godavari",
+        "Brahmaputra"
+      ],
+      "answer": "Ganga",
+      "hint": "It is considered sacred in India."
+    },
+    {
+      "question": "Who is known as the 'Iron Man of India'?",
+      "options": [
+        "B. R. Ambedkar",
+        "Sardar Vallabhbhai Patel",
+        "Subhas Chandra Bose",
+        "Lal Bahadur Shastri"
+      ],
+      "answer": "Sardar Vallabhbhai Patel",
+      "hint": "He played a key role in uniting the princely states."
+    },
+    {
+      "question": "What is the capital of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "answer": "Canberra",
+      "hint": "It is not the largest city but the political capital."
+    },
+    {
+      "question": "Which gas is known as laughing gas?",
+      "options": [
+        "Oxygen",
+        "Nitrogen Dioxide",
+        "Nitrous Oxide",
+        "Carbon Monoxide"
+      ],
+      "answer": "Nitrous Oxide",
+      "hint": "It is used as an anesthetic in dentistry."
+    },
+    {
+      "question": "Who was the first woman Prime Minister of India?",
+      "options": [
+        "Indira Gandhi",
+        "Sarojini Naidu",
+        "Sonia Gandhi",
+        "Pratibha Patil"
+      ],
+      "answer": "Indira Gandhi",
+      "hint": "She was the daughter of Jawaharlal Nehru."
+    },
+    {
+      "question": "Which Mughal emperor built the Taj Mahal?",
+      "options": [
+        "Akbar",
+        "Shah Jahan",
+        "Jahangir",
+        "Aurangzeb"
+      ],
+      "answer": "Shah Jahan",
+      "hint": "He built it in memory of his wife Mumtaz Mahal."
+    },
+    {
+      "question": "In which year did India get Independence?",
+      "options": [
+        "1945",
+        "1946",
+        "1947",
+        "1950"
+      ],
+      "answer": "1947",
+      "hint": "It was the midnight of August 15."
+    },
+    {
+      "question": "Which is the largest desert in the world?",
+      "options": [
+        "Thar",
+        "Sahara",
+        "Antarctica",
+        "Gobi"
+      ],
+      "answer": "Antarctica",
+      "hint": "It is a cold desert covered with ice."
+    },
+    {
+      "question": "Who discovered the sea route to India?",
+      "options": [
+        "Christopher Columbus",
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "Marco Polo"
+      ],
+      "answer": "Vasco da Gama",
+      "hint": "He first reached Calicut in 1498."
+    },
+    {
+      "question": "Which element has the chemical symbol 'Na'?",
+      "options": [
+        "Sodium",
+        "Nitrogen",
+        "Neon",
+        "Nickel"
+      ],
+      "answer": "Sodium",
+      "hint": "It is a soft metal and reacts quickly with water."
+    },
+    {
+      "question": "Which Indian state is known as the 'Land of Five Rivers'?",
+      "options": [
+        "Haryana",
+        "Punjab",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "answer": "Punjab",
+      "hint": "The name of the state itself means 'five rivers'."
+    },
+    {
+      "question": "Who was the first President of India?",
+      "options": [
+        "Rajendra Prasad",
+        "S. Radhakrishnan",
+        "Zakir Hussain",
+        "V. V. Giri"
+      ],
+      "answer": "Rajendra Prasad",
+      "hint": "He served from 1950 to 1962."
+    },
+    {
+      "question": "Which country is known as the 'Land of Thousand Lakes'?",
+      "options": [
+        "Norway",
+        "Sweden",
+        "Finland",
+        "Switzerland"
+      ],
+      "answer": "Finland",
+      "hint": "It is in Northern Europe."
+    },
+    {
+      "question": "Which vitamin is produced in the human body when exposed to sunlight?",
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B12"
+      ],
+      "answer": "Vitamin D",
+      "hint": "It helps in absorption of calcium."
+    },
+    {
+      "question": "Who is known as the 'Missile Man of India'?",
+      "options": [
+        "Homi J. Bhabha",
+        "Vikram Sarabhai",
+        "A. P. J. Abdul Kalam",
+        "Satish Dhawan"
+      ],
+      "answer": "A. P. J. Abdul Kalam",
+      "hint": "He also became the President of India."
+    },
+    {
+      "question": "What is the SI unit of Force?",
+      "options": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": "Newton",
+      "hint": "It is named after Sir Isaac Newton."
+    },
+    {
+      "question": "Which planet has the Great Red Spot?",
+      "options": [
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "answer": "Jupiter",
+      "hint": "It is the largest planet in the solar system."
+    },
+    {
+      "question": "Which Indian city is called the 'City of Joy'?",
+      "options": [
+        "Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Chennai"
+      ],
+      "answer": "Kolkata",
+      "hint": "It is also famous for the Howrah Bridge."
+    },
+    {
+      "question": "Which Indian scientist is known as the 'Wizard of the Nano World'?",
+      "options": [
+        "C. V. Raman",
+        "Satyendra Nath Bose",
+        "C. N. R. Rao",
+        "Venkatraman Ramakrishnan"
+      ],
+      "answer": "C. N. R. Rao",
+      "hint": "He is an expert in solid-state and structural chemistry."
+    },
+    {
+      "question": "What is the national animal of China?",
+      "options": [
+        "Panda",
+        "Tiger",
+        "Dragon",
+        "Leopard"
+      ],
+      "answer": "Panda",
+      "hint": "This black and white bear is also a symbol of peace."
+    },
+    {
+      "question": "Which metal is liquid at room temperature?",
+      "options": [
+        "Iron",
+        "Mercury",
+        "Lead",
+        "Silver"
+      ],
+      "answer": "Mercury",
+      "hint": "It is used in thermometers."
+    },
+    {
+      "question": "Who was the first woman to win a Nobel Prize?",
+      "options": [
+        "Mother Teresa",
+        "Marie Curie",
+        "Rosalind Franklin",
+        "Indira Gandhi"
+      ],
+      "answer": "Marie Curie",
+      "hint": "She discovered polonium and radium."
+    },
+    {
+      "question": "Which is the highest mountain peak in the world?",
+      "options": [
+        "K2",
+        "Kangchenjunga",
+        "Everest",
+        "Lhotse"
+      ],
+      "answer": "Everest",
+      "hint": "It is also called Sagarmatha in Nepal."
+    },
+    {
+      "question": "Which Indian city is called the 'Silicon Valley of India'?",
+      "options": [
+        "Hyderabad",
+        "Bangalore",
+        "Pune",
+        "Chennai"
+      ],
+      "answer": "Bangalore",
+      "hint": "It is the hub of IT companies."
+    },
+    {
+      "question": "Who is the author of 'Discovery of India'?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Rabindranath Tagore",
+        "Mahatma Gandhi",
+        "B. R. Ambedkar"
+      ],
+      "answer": "Jawaharlal Nehru",
+      "hint": "He wrote it during his imprisonment."
+    },
+    {
+      "question": "Which blood group is known as the universal donor?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O Negative"
+      ],
+      "answer": "O Negative",
+      "hint": "It can be given to any blood group."
+    },
+    {
+      "question": "What is the national sport of Japan?",
+      "options": [
+        "Karate",
+        "Sumo Wrestling",
+        "Judo",
+        "Kendo"
+      ],
+      "answer": "Sumo Wrestling",
+      "hint": "It is a traditional Japanese wrestling sport."
+    },
+    {
+      "question": "Which Indian state is the largest by area?",
+      "options": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Rajasthan"
+      ],
+      "answer": "Rajasthan",
+      "hint": "It is famous for Thar Desert."
+    }
+  ]
+}
